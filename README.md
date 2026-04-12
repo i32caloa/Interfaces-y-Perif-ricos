@@ -11,24 +11,24 @@ Este repositorio contiene el código y los esquemas de montaje correspondientes 
 
 ## Estructura del Repositorio
 
-El repositorio se divide en cinco prácticas principales, cada una enfocada en una técnica o interfaz diferente de los microcontroladores:
+El repositorio se organiza en las siguientes carpetas. Puedes acceder a cada una haciendo clic en el título:
 
-### Práctica 1: Lógica y Algoritmia Básica
+### [Práctica 1: Lógica y Algoritmia Básica](./Practica1)
 Programa orientado al cálculo y manejo de números primos y divisores.
-* **Características:** Incluye funciones para validar rangos numéricos, encontrar números primos, calcular el número de divisores y almacenar o buscar valores específicos dentro de arrays.
+* **Características:** Incluye funciones para validar rangos numéricos, identificar números primos, inicializar arrays y realizar búsquedas de valores específicos.
 
-### Práctica 2: Interfaz de E/S Digital
-Manejo de entradas y salidas digitales básicas.
-* **Características:** Control de una secuencia de 5 LEDs en función del estado de un interruptor. Implementa una lógica de conteo que detecta cuándo el interruptor ha sido accionado mediante el control de cambios de estado.
+### [Práctica 2: Interfaz de E/S Digital](./Práctica2)
+Manejo de entradas y salidas digitales básicas mediante el uso de interruptores y LEDs.
+* **Características:** Control de una secuencia de 5 LEDs e implementación de una lógica de conteo que detecta cuántas veces ha sido accionado un interruptor mediante el control de cambios de estado.
 
-### Práctica 3: Interfaz de E/S Analógico
-Uso de conversores analógico-digitales y visualización de datos.
-* **Características:** Lectura de un sensor de luz (LDR) para calcular los luxes y lectura de un potenciómetro para establecer un umbral de activación. Los resultados y el estado del umbral se muestran en tiempo real a través de una pantalla LCD. 
+### [Práctica 3: Interfaz de E/S Analógico](./Práctica3)
+Uso de conversores analógico-digitales para la monitorización de sensores y visualización en tiempo real.
+* **Características:** Lectura de un sensor de luz LDR para el cálculo de luxes y uso de un potenciómetro para establecer umbrales de activación, visualizando los datos en una pantalla LCD.
 
-### Práctica 4: Interrupciones
-Gestión de eventos asíncronos mediante interrupciones hardware.
-* **Características:** Utiliza dos botones conectados a pines de interrupción para cambiar de forma dinámica entre un sensor digital o analógico simulado, y para alternar entre diferentes tipos de filtros de procesamiento de datos. Los filtros calculan estadísticas sobre un array de 100 muestras, como recuento de ceros/unos, medias de pares/impares, valores máximos o promedios totales.
+### [Práctica 4: Interrupciones](./Práctica4)
+Gestión de eventos asíncronos mediante el uso de interrupciones hardware en Arduino.
+* **Características:** Uso de botones configurados con interrupciones para alternar entre sensores digitales y analógicos. Incluye procesamiento de datos mediante filtros estadísticos como recuento de valores, promedios y cálculo de máximos.
 
-### Práctica 5: Técnica E/S Sondeo (Polling)
-Implementación de la técnica de sondeo para monitorización continua.
-* **Características:** Monitorización de 3 sensores de movimiento PIR. Cada vez que un sensor detecta una intrusión, se enciende su LED correspondiente y se notifica por puerto serie. El tiempo de espera del bucle de sondeo es variable y se ajusta dinámicamente leyendo el valor de un potenciómetro.
+### [Práctica 5: Técnica E/S Sondeo (Polling)](./Práctica5)
+Implementación de la técnica de sondeo para la monitorización continua de periféricos.
+* **Características:** Supervisión de tres sensores de movimiento PIR y activación de indicadores LED en caso de detección. El sistema permite ajustar dinámicamente el tiempo de espera del bucle de sondeo mediante un potenciómetro.
